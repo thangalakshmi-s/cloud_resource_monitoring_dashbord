@@ -14,7 +14,7 @@
 #### Boto3, 
 ####  Pandas
 ## How to Run 
-### 1. Clone the repository: git clone YOUR_REPOSITORY_URL
-### 2. Go to the project folder: cd YOUR_PROJECT_FOLDER
+### 1. Clone the repository: git clone git@github.com:thangalakshmi-s/cloud_resource_monitoring_dashbord.git
+### 2. Go to the project folder: cd C:\Users\rajv6\oci-resource-monitor
 ### 3. Install packages: pip install -r requirements.txt
 ### 4. Run the dashboard: streamlit run app.py
