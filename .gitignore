@@ -1,0 +1,8 @@
+venv/, .venv/, pycache/, *.pyc, .env, .aws/, credentials, *.pem, .DS_Store
+app_backup*.py, aws_dashboard_compact_hackathon*.py,
+
+aws_dashboard_with_memory_disk.py
+
+aws_full_dashboard_app.py
+
+aws_professional_dashboard_theme_switch.py
